@@ -64,7 +64,7 @@ const myMovies = [
         tmdbUrl: "https://www.themoviedb.org/movie/1827582-chair-chair"
     },
     {
-        title: "Untitled Third Film",
+        title: "Untitled Third Film Of The Chair Trilogy",
         slug: "untitled-third-film",
         year: "2026",
         genre: "Project In Progress",
