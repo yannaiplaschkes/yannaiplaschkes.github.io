@@ -519,3 +519,10 @@ body::after {
 html {
     overflow-x: hidden;
 }
+
+.profile-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
