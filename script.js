@@ -70,19 +70,28 @@ displayMovies();
 
 // easter egg
 const pfp = document.querySelector(".profile-pic");
+let clicks = 0;
+let clickTimer;
 let flashing = false;
 
-pfp.addEventListener("click", function (e) {
-    if (e.detail === 5 && !flashing) {
-        flashing = true;
+if (pfp) {
+    pfp.addEventListener("click", function () {
+        if (flashing) return;
 
-        const flash = document.createElement("div");
-        flash.id = "flash";
-        document.body.appendChild(flash);
+        clicks++;
+        clearTimeout(clickTimer);
+        clickTimer = setTimeout(function () { clicks = 0; }, 1000);
 
-        // after 3 seconds, go to the secret page
-        setTimeout(function () {
-            window.location.href = "secret.html";
-        }, 3000);
-    }
-});
+        if (clicks === 5) {
+            flashing = true;
+
+            const flash = document.createElement("div");
+            flash.id = "flash";
+            document.body.appendChild(flash);
+
+            setTimeout(function () {
+                window.location.href = "secret.html";
+            }, 3000);
+        }
+    });
+}
