@@ -526,3 +526,7 @@ html {
     justify-content: center;
     gap: 12px;
 }
+
+.profile-pic {
+    user-select: none;
+}
