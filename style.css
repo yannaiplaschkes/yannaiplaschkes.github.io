@@ -530,3 +530,16 @@ html {
 .profile-pic {
     user-select: none;
 }
+
+#flash {
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    z-index: 20000;
+    opacity: 0;
+    animation: flashIn 0.4s ease forwards;
+}
+
+@keyframes flashIn {
+    to { opacity: 1; }
+}
