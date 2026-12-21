@@ -67,3 +67,12 @@ function displayMovies() {
 }
 
 displayMovies();
+
+// easter egg
+const pfp = document.querySelector(".profile-pic");
+
+pfp.addEventListener("click", function (e) {
+    if (e.detail === 3) {
+        window.location.href = "secret.html";
+    }
+});
