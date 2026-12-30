@@ -63,8 +63,8 @@ const myMovies = [
                 stars: 3,
                 text: "Better than I expected. Clearly a step up from The Life of a Chair and definetly above an avarage short film for me.",
                 url: "https://boxd.it/hnJ2Id"
-            },
-            {   
+            }
+        ],
         youtubeUrl: "https://youtu.be/_byLffcYIP8?is=G0CUIq2FJyxgvQp5",
         trailerUrl: "https://www.youtube.com/watch?v=4sXU7nCGdpM",
         letterboxdUrl: "https://letterboxd.com/film/chair-chair/",
